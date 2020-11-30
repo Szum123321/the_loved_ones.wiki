@@ -1,5 +1,8 @@
 ## Welcome to The loved ones wiki!
 
+### Installation:
+ - Please refer to [Fabric's wiki](https://fabricmc.net/wiki/install)
+
 ---
 
 ### Default behavior:
